@@ -1,0 +1,87 @@
+{
+  "classes": [
+    "brute_force",
+    "credential_stuffing",
+    "device_spoofing",
+    "impossible_travel",
+    "insider_drift",
+    "lateral_movement",
+    "low_slow_exfil",
+    "unknown"
+  ],
+  "grouped_cv": {
+    "per_class": {
+      "brute_force": {
+        "precision": 1.0,
+        "recall": 0.99867197875166,
+        "f1-score": 0.9993355481727575,
+        "support": 1506.0
+      },
+      "credential_stuffing": {
+        "precision": 1.0,
+        "recall": 0.9991150442477876,
+        "f1-score": 0.9995573262505534,
+        "support": 1130.0
+      },
+      "device_spoofing": {
+        "precision": 0.9986754966887417,
+        "recall": 1.0,
+        "f1-score": 0.9993373094764745,
+        "support": 754.0
+      },
+      "impossible_travel": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1130.0
+      },
+      "insider_drift": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "lateral_movement": {
+        "precision": 0.9976662777129521,
+        "recall": 0.9965034965034965,
+        "f1-score": 0.9970845481049563,
+        "support": 858.0
+      },
+      "low_slow_exfil": {
+        "precision": 0.9991158267020336,
+        "recall": 1.0,
+        "f1-score": 0.9995577178239717,
+        "support": 1130.0
+      },
+      "unknown": {
+        "precision": 0.9979704262104958,
+        "recall": 0.9985494633014216,
+        "f1-score": 0.9982598607888631,
+        "support": 3447.0
+      }
+    },
+    "macro_f1": 0.936641538827197,
+    "accuracy": 0.9986946480570338,
+    "weighted_f1": 0.9986946429471746
+  },
+  "random_cv": {
+    "macro_f1": 0.9573893334262022,
+    "accuracy": 0.9987950597449543
+  },
+  "end_to_end": {
+    "attack_events_total": 7533,
+    "attack_events_flagged": 6512,
+    "attack_events_flagged_and_named_correctly": 6504,
+    "end_to_end_rate": 0.8634010354440462,
+    "test_period_end_to_end_rate": 0.8603435399551904,
+    "false_alarms_flagged": 3447,
+    "false_alarms_recognised_as_unknown": 3442
+  },
+  "rule_overrides": 2426,
+  "timings": {
+    "load_s": 1.59,
+    "cv_grouped_s": 11.96,
+    "cv_random_s": 10.76,
+    "final_fit_s": 2.69
+  }
+}

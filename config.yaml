@@ -1,0 +1,42 @@
+# ==============================================================================
+# Pipeline Configuration Parameters
+# ==============================================================================
+
+# Data Generation & Threat Injection Settings (Phase 1)
+anomaly_injection_rate: 0.02
+num_entities: 1000
+days_of_data: 60
+
+# File & Output Directories
+output_logs_path: "data/raw/logs.csv"
+output_labels_path: "data/raw/labels.csv"
+output_profiles_path: "data/raw/entity_profiles.json"
+
+# Sequence Model Settings (Phase 3)
+seq_length: 32
+batch_size: 512
+epochs: 15
+early_stopping_patience: 3
+train_windows_per_epoch: 65536   # random sample of normal windows per epoch (keeps CPU training ~1 min/epoch)
+torch_threads: 4
+learning_rate: 0.002
+lstm_hidden_dim: 64
+transformer_heads: 4
+transformer_layers: 3
+
+# Ensembling (Phase 2 profile detector + Phase 3 sequence model)
+# The blend weight is now chosen automatically on the validation period (see reports/metrics/phase3.json).
+# Set a number between 0 and 1 here to force a fixed sequence-model weight instead.
+sequence_model_weight_override: null
+
+# Alerting: events above the 99th percentile of benign validation scores are flagged (~1% false-positive budget)
+
+# Classifier (Phase 4)
+xgb_threads: 4
+
+# Explainability (Phase 5): how SHAP and sequence-reconstruction evidence are blended when ranking reasons
+shap_attribution_weight: 0.6
+sequence_attribution_weight: 0.4
+
+# Reproducibility
+random_seed: 42

@@ -1,0 +1,43 @@
+{
+  "n_events": 376725,
+  "validation": {
+    "StatProfile": {
+      "roc_auc": 0.9537934921447536,
+      "pr_auc": 0.7757220399596817,
+      "fpr_at_top1pct": 0.0005389479735556194,
+      "precision_at_top1pct": 0.9469964664310954
+    },
+    "IForest": {
+      "roc_auc": 0.8816727074194959,
+      "pr_auc": 0.2118724062266763,
+      "fpr_at_top1pct": 0.006126041966082208,
+      "precision_at_top1pct": 0.39752650176678445
+    },
+    "OC-SVM": {
+      "roc_auc": 0.9117565707006196,
+      "pr_auc": 0.6375827438735038,
+      "fpr_at_top1pct": 0.0018324231100891061,
+      "precision_at_top1pct": 0.8197879858657244
+    }
+  },
+  "selected_model": "StatProfile",
+  "test": {
+    "roc_auc": 0.9801431869963205,
+    "pr_auc": 0.8858552926870178,
+    "fpr_at_top1pct": 0.0,
+    "precision_at_top1pct": 1.0,
+    "threshold": 16.662332933767964,
+    "recall_at_threshold": 0.8603435399551904,
+    "precision_at_threshold": 0.675263774912075,
+    "fpr_at_threshold": 0.01004168932390792
+  },
+  "timings": {
+    "load_data_s": 0.54,
+    "profiles_s": 1.7,
+    "features_s": 1.59,
+    "fit_statprofile_s": 0.49,
+    "fit_iforest_s": 1.37,
+    "fit_ocsvm_s": 1.15,
+    "score_and_select_s": 17.35
+  }
+}

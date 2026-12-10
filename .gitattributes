@@ -1,0 +1,5 @@
+*.pdf binary
+*.png binary
+*.pkl binary
+*.pt binary
+*.parquet binary
